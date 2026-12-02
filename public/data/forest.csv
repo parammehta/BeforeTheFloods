@@ -1,210 +1,210 @@
 code,name,agri,forest,year
-ABW,Aruba,11.11,2.33,2023
-AFG,Afghanistan,58.44,1.85,2023
-AGO,Angola,36.95,52.09,2023
-ALB,Albania,38.12,28.79,2023
-AND,Andorra,39.87,34.04,2023
-ARE,United Arab Emirates,5.52,4.47,2023
-ARG,Argentina,42.44,10.32,2023
-ARM,Armenia,58.59,11.62,2023
-ASM,American Samoa,14.8,85.2,2023
-ATG,Antigua and Barbuda,20.45,18.01,2023
-AUS,Australia,47.22,17.42,2023
-AUT,Austria,31.47,47.24,2023
-AZE,Azerbaijan,57.83,14.11,2023
-BDI,Burundi,83.89,10.89,2023
-BEL,Belgium,44.38,22.6,2023
-BEN,Benin,41.83,26.47,2023
-BFA,Burkina Faso,53.4,22.17,2023
-BGD,Bangladesh,72.31,14.49,2023
-BGR,Bulgaria,46.09,36.22,2023
-BHR,Bahrain,10.13,0.95,2023
-BHS,"Bahamas, The",1.3,50.94,2023
-BIH,Bosnia and Herzegovina,21.74,42.73,2023
-BLR,Belarus,39.58,43.41,2023
-BLZ,Belize,7.98,54.52,2023
-BMU,Bermuda,5.56,18.52,2023
-BOL,Bolivia,35.83,46.35,2023
-BRA,Brazil,28.33,58.98,2023
-BRB,Barbados,23.26,14.65,2023
-BRN,Brunei Darussalam,2.54,72.11,2023
-BTN,Bhutan,13.82,71.61,2023
-BWA,Botswana,45.63,26.29,2023
-CAF,Central African Republic,9.1,35.66,2023
-CAN,Canada,6.47,39.46,2023
-CHE,Switzerland,37.79,32.38,2023
+ABW,Aruba,11.11,2.72,2024
+AFG,Afghanistan,58.39,1.85,2024
+AGO,Angola,36.32,51.15,2024
+ALB,Albania,41.11,34.34,2024
+AND,Andorra,41.86,38.91,2024
+ARE,United Arab Emirates,5.6,4.57,2024
+ARG,Argentina,29.52,17.09,2024
+ARM,Armenia,59.36,11.85,2024
+ASM,American Samoa,13.57,79.65,2024
+ATG,Antigua and Barbuda,21.12,17.85,2024
+AUS,Australia,47.28,17.37,2024
+AUT,Austria,31.1,47.27,2024
+AZE,Azerbaijan,57.76,14.56,2024
+BDI,Burundi,74.21,10.89,2024
+BEL,Belgium,44.41,21.99,2024
+BEN,Benin,43.14,28.12,2024
+BFA,Burkina Faso,62.58,12.27,2024
+BGD,Bangladesh,72.21,14.4,2024
+BGR,Bulgaria,46.19,36.35,2024
+BHR,Bahrain,10.29,4.86,2024
+BHS,"Bahamas, The",1.3,50.94,2024
+BIH,Bosnia and Herzegovina,22.43,42.21,2024
+BLR,Belarus,39.07,44.09,2024
+BLZ,Belize,8.15,57.98,2024
+BMU,Bermuda,5.56,14.44,2024
+BOL,Bolivia,36.13,50.19,2024
+BRA,Brazil,28.37,58.55,2024
+BRB,Barbados,23.2,14.62,2024
+BRN,Brunei Darussalam,2.9,72.11,2024
+BTN,Bhutan,13.82,70.35,2024
+BWA,Botswana,45.63,27.76,2024
+CAF,Central African Republic,9.34,72.46,2024
+CAN,Canada,6.46,41.97,2024
+CHE,Switzerland,37.72,32.02,2024
 CHI,Channel Islands,43.28,5.15,2021
-CHL,Chile,14.4,25.01,2023
-CHN,China,55.43,24.03,2023
-CIV,Cote d'Ivoire,86.48,7.86,2023
-CMR,Cameroon,20.94,42.67,2023
-COD,"Congo, Dem. Rep.",15.48,54.19,2023
-COG,"Congo, Rep.",31.19,64.13,2023
-COL,Colombia,36.49,52.77,2023
-COM,Comoros,71.47,16.98,2023
-CPV,Cabo Verde,19.6,11.57,2023
-CRI,Costa Rica,33.14,60.4,2023
-CUB,Cuba,61.67,31.23,2023
-CYM,Cayman Islands,11.25,52.47,2023
-CYP,Cyprus,13.96,18.67,2023
-CZE,Czechia,45.8,34.76,2023
-DEU,Germany,47.47,32.68,2023
-DJI,Djibouti,73.51,0.26,2023
-DMA,Dominica,33.33,63.83,2023
-DNK,Denmark,65.53,15.78,2023
-DOM,Dominican Republic,55.35,44.99,2023
-DZA,Algeria,17.36,0.83,2023
-ECU,Ecuador,21.54,49.55,2023
-EGY,"Egypt, Arab Rep.",4.08,0.05,2023
-ERI,Eritrea,62.65,8.63,2023
-ESP,Spain,49.58,37.19,2023
-EST,Estonia,23.12,57.07,2023
-ETH,Ethiopia,34.08,14.93,2023
-FIN,Finland,7.44,73.72,2023
-FJI,Fiji,17.06,63.5,2023
-FRA,France,52.5,32.48,2023
-FRO,Faroe Islands,70.12,0.06,2023
-FSM,"Micronesia, Fed. Sts.",7.14,92.16,2023
-GAB,Gabon,8.36,91.18,2023
-GBR,United Kingdom,70.31,13.29,2023
-GEO,Georgia,34.13,40.62,2023
-GHA,Ghana,55.39,35.19,2023
-GIN,Guinea,73.23,24.7,2023
-GMB,"Gambia, The",62.65,22.28,2023
-GNB,Guinea-Bissau,29.89,69.51,2023
-GNQ,Equatorial Guinea,3.73,86.39,2023
-GRC,Greece,41.68,30.27,2023
-GRD,Grenada,23.53,52.06,2023
-GRL,Greenland,0.59,0,2023
-GTM,Guatemala,43.04,32.6,2023
-GUM,Guam,29.63,51.85,2023
-GUY,Guyana,3.41,87.09,2023
-HND,Honduras,31.96,56.27,2023
-HRV,Croatia,26.55,34.79,2023
-HTI,Haiti,65.13,12.26,2023
-HUN,Hungary,55.7,22.45,2023
-IDN,Indonesia,29.13,47.72,2023
-IMN,Isle of Man,69.09,6.07,2023
-IND,India,60.06,24.54,2023
-IRL,Ireland,60.81,11.53,2023
-IRN,"Iran, Islamic Rep.",29.01,6.65,2023
-IRQ,Iraq,21.83,1.9,2023
-ISL,Iceland,16.25,0.53,2023
-ISR,Israel,24.8,6.47,2023
-ITA,Italy,44.26,32.89,2023
-JAM,Jamaica,38.5,56.19,2023
-JOR,Jordan,11.53,1.1,2023
-JPN,Japan,12.64,68.4,2023
-KAZ,Kazakhstan,79.37,1.31,2023
-KEN,Kenya,49.53,6.22,2023
-KGZ,Kyrgyz Republic,54.01,7.14,2023
-KHM,Cambodia,34.86,43.06,2023
-KIR,Kiribati,41.98,1.46,2023
-KNA,St. Kitts and Nevis,23.08,42.31,2023
-KOR,"Korea, Rep.",16.07,64.11,2023
-KWT,Kuwait,8.42,0.35,2023
-LAO,Lao PDR,9.91,71.46,2023
-LBN,Lebanon,65.91,14.19,2023
-LBR,Liberia,19.97,78.14,2023
-LBY,Libya,8.72,0.12,2023
-LCA,St. Lucia,16.3,34.05,2023
-LIE,Liechtenstein,32.31,41.88,2023
-LKA,Sri Lanka,48.61,34,2023
-LSO,Lesotho,77.76,1.14,2023
-LTU,Lithuania,45.89,35.23,2023
-LUX,Luxembourg,51.66,34.45,2023
-LVA,Latvia,31.67,55,2023
-MAR,Morocco,66.74,12.94,2023
-MDA,Moldova,74.1,11.74,2023
-MDG,Madagascar,70.29,21.3,2023
-MDV,Maldives,19.8,2.75,2023
-MEX,Mexico,50.69,33.6,2023
-MHL,Marshall Islands,38.89,52.22,2023
-MKD,North Macedonia,49.6,39.71,2023
-MLI,Mali,35.47,10.9,2023
-MLT,Malta,25.91,1.44,2023
-MMR,Myanmar,19.91,42.4,2023
-MNE,Montenegro,19.59,61.49,2023
-MNG,Mongolia,68.96,9.09,2023
-MNP,Northern Mariana Islands,1.17,52.96,2023
-MOZ,Mozambique,52.79,45.81,2023
-MRT,Mauritania,38.53,0.29,2023
-MUS,Mauritius,43.04,19.47,2023
-MWI,Malawi,64.17,22.44,2023
-MYS,Malaysia,26.09,57.72,2023
-NAM,Namibia,47.14,7.81,2023
-NCL,New Caledonia,10.07,45.83,2023
-NER,Niger,36.79,0.82,2023
-NGA,Nigeria,76.2,23.21,2023
+CHL,Chile,14.41,24.48,2024
+CHN,China,41.74,24.02,2024
+CIV,Cote d'Ivoire,83.86,12.12,2024
+CMR,Cameroon,21.08,40.74,2024
+COD,"Congo, Dem. Rep.",16.19,61.52,2024
+COG,"Congo, Rep.",31.19,63.95,2024
+COL,Colombia,36.54,53.71,2024
+COM,Comoros,78.91,17.79,2024
+CPV,Cabo Verde,24.79,12.52,2024
+CRI,Costa Rica,31.43,59.06,2024
+CUB,Cuba,61.67,34.88,2024
+CYM,Cayman Islands,11.25,53,2024
+CYP,Cyprus,13.56,18.6,2024
+CZE,Czechia,45.81,38.36,2024
+DEU,Germany,47.42,32.84,2024
+DJI,Djibouti,73.53,0.26,2024
+DMA,Dominica,32.62,76.42,2024
+DNK,Denmark,65.13,16.01,2024
+DOM,Dominican Republic,51.48,46.7,2024
+DZA,Algeria,17.35,0.71,2024
+ECU,Ecuador,20.29,49.69,2024
+EGY,"Egypt, Arab Rep.",4.25,0,2024
+ERI,Eritrea,62.84,11.99,2024
+ESP,Spain,49.3,38.23,2024
+EST,Estonia,22.98,57.25,2024
+ETH,Ethiopia,34.27,23.84,2024
+FIN,Finland,7.43,74.15,2024
+FJI,Fiji,17,61.74,2024
+FRA,France,52.77,32.85,2024
+FRO,Faroe Islands,70.12,0.06,2024
+FSM,"Micronesia, Fed. Sts.",7.7,92.07,2024
+GAB,Gabon,6.88,91.44,2024
+GBR,United Kingdom,69.21,13.5,2024
+GEO,Georgia,33.71,44.62,2024
+GHA,Ghana,55.39,30.86,2024
+GIN,Guinea,73.22,20.04,2024
+GMB,"Gambia, The",76.12,21.34,2024
+GNB,Guinea-Bissau,31.4,74.82,2024
+GNQ,Equatorial Guinea,3.44,86.09,2024
+GRC,Greece,38.91,36.95,2024
+GRD,Grenada,23.26,51.45,2024
+GRL,Greenland,0.59,0,2024
+GTM,Guatemala,46.04,33.12,2024
+GUM,Guam,29.57,52.26,2024
+GUY,Guyana,3.41,87.07,2024
+HND,Honduras,28.49,52.83,2024
+HRV,Croatia,26.22,34.75,2024
+HTI,Haiti,65.14,13.45,2024
+HUN,Hungary,55.52,22.81,2024
+IDN,Indonesia,28.93,50.67,2024
+IMN,Isle of Man,68.27,6.41,2024
+IND,India,59.94,24.44,2024
+IRL,Ireland,65.15,11.97,2024
+IRN,"Iran, Islamic Rep.",29.01,6.63,2024
+IRQ,Iraq,21.65,1.61,2024
+ISL,Iceland,16.25,0.6,2024
+ISR,Israel,23.79,6.84,2024
+ITA,Italy,43.63,31.82,2024
+JAM,Jamaica,39.05,56.55,2024
+JOR,Jordan,11.57,0.8,2024
+JPN,Japan,12.57,68.34,2024
+KAZ,Kazakhstan,79.19,1.3,2024
+KEN,Kenya,50.04,6.63,2024
+KGZ,Kyrgyz Republic,53.96,6.55,2024
+KHM,Cambodia,34.67,37.63,2024
+KIR,Kiribati,41.92,1.32,2024
+KNA,St. Kitts and Nevis,22.99,42.15,2024
+KOR,"Korea, Rep.",15.99,64.37,2024
+KWT,Kuwait,8.42,0.35,2024
+LAO,Lao PDR,9.54,56.64,2024
+LBN,Lebanon,63.67,13.8,2024
+LBR,Liberia,20.1,66.1,2024
+LBY,Libya,8.72,0.12,2024
+LCA,St. Lucia,16.28,53.75,2024
+LIE,Liechtenstein,32.31,36.81,2024
+LKA,Sri Lanka,48.77,34.36,2024
+LSO,Lesotho,92.89,1.14,2024
+LTU,Lithuania,45.65,35.37,2024
+LUX,Luxembourg,51.67,34.45,2024
+LVA,Latvia,31.67,55.61,2024
+MAR,Morocco,67.22,12.76,2024
+MDA,Moldova,73.23,11.26,2024
+MDG,Madagascar,70.36,17.27,2024
+MDV,Maldives,19.8,12.48,2024
+MEX,Mexico,50.63,34.15,2024
+MHL,Marshall Islands,40.17,53.65,2024
+MKD,North Macedonia,49.21,40.81,2024
+MLI,Mali,34.15,8.67,2024
+MLT,Malta,25.45,1.49,2024
+MMR,Myanmar,19.93,41.96,2024
+MNE,Montenegro,18.46,61.49,2024
+MNG,Mongolia,68.81,9.1,2024
+MNP,Northern Mariana Islands,2.28,53.3,2024
+MOZ,Mozambique,56.11,41.34,2024
+MRT,Mauritania,38.53,0.99,2024
+MUS,Mauritius,40.86,19.14,2024
+MWI,Malawi,65.04,22,2024
+MYS,Malaysia,24.79,57.66,2024
+NAM,Namibia,47.14,9.77,2024
+NCL,New Caledonia,9.8,48.05,2024
+NER,Niger,36.8,0.84,2024
+NGA,Nigeria,77.09,18.95,2024
 NIC,Nicaragua,42.31,25.82,2023
-NLD,Netherlands,53.55,11.06,2023
-NOR,Norway,2.7,33.5,2023
-NPL,Nepal,26.12,41.59,2023
-NRU,Naoero,20,0,2023
-NZL,New Zealand,36.88,37.79,2023
-OMN,Oman,4.76,0.01,2023
-PAK,Pakistan,46.69,4.67,2023
-PAN,Panama,29.52,56.34,2023
-PER,Peru,19.05,56.1,2023
-PHL,Philippines,42.67,24.46,2023
-PLW,Palau,9.35,90.54,2023
-PNG,Papua New Guinea,3.1,78.95,2023
-POL,Poland,47.61,31.08,2023
-PRI,Puerto Rico (US),19.04,56.12,2023
-PRK,"Korea, Dem. People's Rep.",21.55,49.55,2023
-PRT,Portugal,43.34,36.15,2023
-PRY,Paraguay,54.11,38.54,2023
-PSE,West Bank and Gaza,64.93,1.68,2023
-PYF,French Polynesia,8.66,43.06,2023
-QAT,Qatar,6.44,0,2023
-ROU,Romania,55.26,30.12,2023
-RUS,Russian Federation,13.17,49.78,2023
-RWA,Rwanda,76.33,11.31,2023
-SAU,Saudi Arabia,80.77,0.45,2023
-SDN,Sudan,60.31,9.55,2023
-SEN,Senegal,49.4,41.28,2023
-SGP,Singapore,0.92,20.93,2023
-SLB,Solomon Islands,3.9,90.06,2023
-SLE,Sierra Leone,54.71,34.3,2023
-SLV,El Salvador,57.71,27.53,2023
-SMR,San Marino,38.33,16.67,2023
-SOM,"Somalia, Fed. Rep.",70.34,9.17,2023
-SRB,Serbia,40.39,32.39,2023
-SSD,South Sudan,44.86,11.33,2023
-STP,Sao Tome and Principe,44.79,52.13,2023
-SUR,Suriname,0.45,94.45,2023
-SVK,Slovak Republic,37.96,40.06,2023
-SVN,Slovenia,30.36,61.17,2023
-SWE,Sweden,7.32,68.7,2023
-SWZ,Eswatini,69.48,29.14,2023
-SYC,Seychelles,3.37,73.26,2023
-SYR,Syrian Arab Republic,74.09,2.84,2023
-TCA,Turks and Caicos Islands,1.05,11.07,2023
-TCD,Chad,39.98,3.16,2023
-TGO,Togo,70.23,22.07,2023
-THA,Thailand,43.8,38.69,2023
-TJK,Tajikistan,27.95,3.08,2023
-TKM,Turkmenistan,84.22,8.78,2023
-TLS,Timor-Leste,22.96,61.66,2023
-TON,Tonga,48.61,12.43,2023
-TTO,Trinidad and Tobago,10.53,44.24,2023
-TUN,Tunisia,62.44,4.55,2023
-TUR,Turkiye,50.14,29.48,2023
-TUV,Tuvalu,60,33.33,2023
-TZA,Tanzania,44.62,50.05,2023
-UGA,Uganda,71.89,11.04,2023
-UKR,Ukraine,71.3,16.76,2023
-URY,Uruguay,81.35,11.96,2023
-USA,United States,46.08,33.87,2023
-UZB,Uzbekistan,58.06,8.55,2023
-VCT,St. Vincent and the Grenadines,17.95,73.18,2023
-VEN,"Venezuela, RB",24.38,52.23,2023
-VGB,British Virgin Islands,46.67,24.13,2023
-VIR,Virgin Islands (U.S.),9.43,58.17,2023
-VNM,Viet Nam,39.21,47.45,2023
-VUT,Vanuatu,15.34,36.28,2023
-WSM,Samoa,17.56,57.64,2023
-YEM,"Yemen, Rep.",44.42,1.04,2023
-ZAF,South Africa,79.42,13.97,2023
-ZMB,Zambia,32.07,59.52,2023
-ZWE,Zimbabwe,41.79,44.74,2023
+NLD,Netherlands,53.43,10.96,2024
+NOR,Norway,2.7,33.25,2024
+NPL,Nepal,26.12,43.6,2024
+NRU,Naoero,16.19,0,2023
+NZL,New Zealand,36.81,38.87,2024
+OMN,Oman,4.78,0.01,2024
+PAK,Pakistan,47.2,4.11,2024
+PAN,Panama,23.08,62.25,2024
+PER,Peru,18.98,52.7,2024
+PHL,Philippines,42.75,24.81,2024
+PLW,Palau,9.35,90.83,2024
+PNG,Papua New Guinea,3.1,75.15,2024
+POL,Poland,46.21,31,2024
+PRI,Puerto Rico (US),18.54,49.75,2024
+PRK,"Korea, Dem. People's Rep.",21.57,64.09,2024
+PRT,Portugal,41.34,36.65,2024
+PRY,Paraguay,54.11,36.52,2024
+PSE,West Bank and Gaza,64.93,1.84,2024
+PYF,French Polynesia,8.14,42.45,2024
+QAT,Qatar,6.44,0.12,2024
+ROU,Romania,55.15,30.21,2024
+RUS,Russian Federation,13.17,50.79,2024
+RWA,Rwanda,75.67,26.09,2024
+SAU,Saudi Arabia,81.68,1.29,2024
+SDN,Sudan,60.31,11.86,2024
+SEN,Senegal,49.41,45.01,2024
+SGP,Singapore,0.91,21.8,2024
+SLB,Solomon Islands,4.14,89.84,2024
+SLE,Sierra Leone,55.24,34.03,2024
+SLV,El Salvador,57.26,33.01,2024
+SMR,San Marino,42.32,16.34,2024
+SOM,"Somalia, Fed. Rep.",70.34,7.82,2024
+SRB,Serbia,38.1,39.22,2024
+SSD,South Sudan,44.71,11.33,2024
+STP,Sao Tome and Principe,46.1,57.55,2024
+SUR,Suriname,0.47,91.54,2024
+SVK,Slovak Republic,37.83,40.32,2024
+SVN,Slovenia,30.36,61.77,2024
+SWE,Sweden,7.3,68.59,2024
+SWZ,Eswatini,69.62,25.27,2024
+SYC,Seychelles,3.37,58.51,2024
+SYR,Syrian Arab Republic,74.13,2.87,2024
+TCA,Turks and Caicos Islands,1.05,11.09,2024
+TCD,Chad,39.98,2.97,2024
+TGO,Togo,69.08,22.46,2024
+THA,Thailand,43.27,38.73,2024
+TJK,Tajikistan,28.01,3.06,2024
+TKM,Turkmenistan,84.32,4.96,2024
+TLS,Timor-Leste,22.96,70.96,2024
+TON,Tonga,48.47,12.13,2024
+TTO,Trinidad and Tobago,11.61,44.16,2024
+TUN,Tunisia,62.09,4.44,2024
+TUR,Turkiye,50.21,29.48,2024
+TUV,Tuvalu,100,39.62,2024
+TZA,Tanzania,45.11,49.63,2024
+UGA,Uganda,80.28,11.95,2024
+UKR,Ukraine,71.3,17.35,2024
+URY,Uruguay,87.36,11.46,2024
+USA,United States,46.08,33.78,2024
+UZB,Uzbekistan,58.95,8.79,2024
+VCT,St. Vincent and the Grenadines,17.99,73.42,2024
+VEN,"Venezuela, RB",24.42,53.44,2024
+VGB,British Virgin Islands,37.75,66.03,2024
+VIR,Virgin Islands (U.S.),8.28,58.94,2024
+VNM,Viet Nam,39.21,47.12,2024
+VUT,Vanuatu,13.26,74.64,2024
+WSM,Samoa,17.77,57.64,2024
+YEM,"Yemen, Rep.",44.42,1.04,2024
+ZAF,South Africa,79.42,18.79,2024
+ZMB,Zambia,32.07,60.5,2024
+ZWE,Zimbabwe,48.06,35.72,2024

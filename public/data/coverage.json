@@ -1,13 +1,13 @@
 {
-  "generated": "2026-09-01",
+  "generated": "2026-12-02",
   "pm25": {
     "first": 1990,
     "last": 2023
   },
   "forest": {
-    "last": 2023
+    "last": 2024
   },
   "emissions": {
-    "last": 2024
+    "last": 2025
   }
 }
